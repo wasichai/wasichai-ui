@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.1](https://github.com/wasichai/wasichai-ui/compare/v2.5.0...v2.5.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **documents:** align @tiptap/core with @tiptap/react 3.35.0 ([#248](https://github.com/wasichai/wasichai-ui/issues/248)) ([23e3e6e](https://github.com/wasichai/wasichai-ui/commit/23e3e6eaf8a5d4ca27ce422c79b3410f5c436910))
+
 ## [2.5.0](https://github.com/wasichai/wasichai-ui/compare/v2.4.0...v2.5.0) (2026-11-24)
 
 
