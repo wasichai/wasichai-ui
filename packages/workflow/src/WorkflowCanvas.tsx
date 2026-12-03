@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Background, Controls, Handle, Position, ReactFlow } from '@xyflow/react'
-import type { Connection, NodeChange, NodeProps } from '@xyflow/react'
+import type { Connection, NodeChangeset, NodeProps } from '@xyflow/react'
 import { cn } from '@wasichai/ui'
 import { localized, stateTone, toFlow } from './workflowGraph'
 import type { XY } from './workflowGraph'
@@ -33,12 +33,11 @@ export function WorkflowCanvas({ definition, positions, selected, onSelectState,
     refit.current?.()
   }, [nodes.length])
 
-  const handleNodesChange = (changes: NodeChange[]) =>
-    changes.forEach((change) => {
+  // xyflow 13 hands a changeset, not an array
+  const handleNodesChange = (changes: NodeChangeset<(typeof nodes)[number]>) =>
+    changes.getByType('position').forEach((change) => {
       // dragging fires a stream of these; only the final position is worth keeping
-      if (change.type === 'position' && change.position && change.dragging === false) {
-        onMove(change.id, change.position)
-      }
+      if (change.position && change.dragging === false) onMove(change.id, change.position)
     })
 
   return (
