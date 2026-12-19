@@ -31,7 +31,7 @@
     },
     "dependencies": {
         "lucide-react": "^1.89.0",
-        "@tiptap/core": "3.35.0",
+        "@tiptap/core": "3.35.2",
         "@tiptap/react": "3.35.2",
         "@tiptap/starter-kit": "3.35.2"
     },
