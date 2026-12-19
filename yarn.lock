@@ -1388,20 +1388,20 @@
   resolved "https://registry.yarnpkg.com/@vitest/spy/-/spy-5.1.2.tgz#8b072c4c9981e180d67ea19edb234cc535362384"
   integrity sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==
 
-"@xyflow/react@13.0.3":
-  version "13.0.3"
-  resolved "https://registry.yarnpkg.com/@xyflow/react/-/react-13.0.3.tgz#34b59f821b78cffc412afd339299bed1dfa26b48"
-  integrity sha512-deKfJUYe1aAMd2j6g/LL+5YRbqIeebOXNfwHhdu6qk4L+h7XRY9UcBgqVSYT8WyXSX+3k6ZGr/hnfx7hLfgUtA==
+"@xyflow/react@13.1.0":
+  version "13.1.0"
+  resolved "https://registry.yarnpkg.com/@xyflow/react/-/react-13.1.0.tgz#e9ec0aff16ae41cbbb90ce95c0e1f782c01bec55"
+  integrity sha512-oghKYdtrt8SksOILgBuyxUJTG/0GRMnDvL6w/2gRk+V2MtPd598YqB3m+tP2BtLP7WpshSnfSutbuApfKigjLQ==
   dependencies:
-    "@xyflow/system" "1.0.1"
+    "@xyflow/system" "1.0.2"
     classcat "^5.0.5"
     react-compiler-runtime "^1.0.0"
     zustand "^5.0.15"
 
-"@xyflow/system@1.0.1":
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/@xyflow/system/-/system-1.0.1.tgz#024dc062e6a0cab08fa6208541bc9eb817894263"
-  integrity sha512-0vMyv9EbnV9lNe15USaIbBxJVuLF2awbzZNT+foIOd59Mpc2rw04oaozoms1TaSetTa376aHl7mJ/YNKqIoqJA==
+"@xyflow/system@1.0.2":
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/@xyflow/system/-/system-1.0.2.tgz#3d9cb8883b425a1ff95890d7a7063f6224bb592a"
+  integrity sha512-hy/Od6wdhHF7k5zQ1emTmgzTxZtT4ub1um2SXmOa1+I281l2Hgt1fcwYIR8H5+8/5bpep2FE1P39MWlEUg7XXA==
   dependencies:
     "@types/d3-drag" "^3.0.7"
     "@types/d3-interpolate" "^3.0.4"
