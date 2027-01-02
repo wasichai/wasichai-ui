@@ -33,7 +33,7 @@
         "lucide-react": "^1.97.0",
         "@tiptap/core": "3.35.2",
         "@tiptap/react": "3.35.3",
-        "@tiptap/starter-kit": "3.35.2"
+        "@tiptap/starter-kit": "3.35.3"
     },
     "peerDependencies": {
         "@wasichai/core": "*",
