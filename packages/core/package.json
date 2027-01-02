@@ -28,7 +28,7 @@
     },
     "dependencies": {
         "@wasichai/ui": "*",
-        "@hookform/resolvers": "7.0.26",
+        "@hookform/resolvers": "7.1.0",
         "lucide-react": "^1.97.0",
         "oidc-client-ts": "3.5.0",
         "react-hook-form": "^7.94.0",
